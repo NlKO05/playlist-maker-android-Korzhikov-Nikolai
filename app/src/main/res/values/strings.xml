@@ -1,0 +1,44 @@
+<resources>
+    <!-- General -->
+    <string name="app_name">Playlist Maker</string>
+    <string name="back">Назад</string>
+    <string name="playlist_maker">Playlist Maker</string>
+
+    <!-- MainScreen -->
+    <string name="favorites">Избранное</string>
+    <string name="playlists">Плейлисты</string>
+    <string name="search">Поиск</string>
+    <string name="settings">Настройки</string>
+
+    <!-- SearchScreen -->
+    <string name="clear">Очистить</string>
+    <string name="clear_history">Очистить историю</string>
+    <string name="no_results">Ничего не нашлось</string>
+    <string name="search_history_title">История поиска</string>
+    <string name="track_item_description">Трек %1$s</string>
+    <string name="unknown_error">Неизвестная ошибка</string>
+
+    <!-- PlaylistsScreen -->
+    <string name="add_to_playlist">Добавить в плейлист</string>
+    <string name="create">Создать</string>
+    <string name="create_new_playlist">Создать новый плейлист</string>
+    <string name="create_playlist">Создать плейлист</string>
+    <string name="duration">Длительность</string>
+    <string name="favorite">Избранное</string>
+    <string name="new_playlist">Новый плейлист</string>
+    <string name="playlist_description">Описание</string>
+    <string name="playlist_name">Название*</string>
+    <string name="tracks_count">%1$d треков</string>
+
+    <!-- SettingsScreen -->
+    <string name="settings_item_agreement">Пользовательское соглашение</string>
+    <string name="settings_item_share">Поделиться приложением</string>
+    <string name="settings_item_support">Написать в поддержку</string>
+    <string name="settings_item_toggle">Тёмная тема</string>
+    <string name="settings_title">Настройки</string>
+    <string name="share_message">https://practicum.yandex.ru/android-developer/</string>
+    <string name="support_body">Спасибо разработчикам и разработчицам за крутое приложение!</string>
+    <string name="support_email">egorsim05@yandex.ru</string>
+    <string name="support_subject">Сообщение разработчикам и разработчицам приложения Playlist Maker</string>
+    <string name="user_agreement_url">https://yandex.ru/legal/practicum_offer/ru/</string>
+</resources>
